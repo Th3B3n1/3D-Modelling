@@ -1,0 +1,296 @@
+@font-face {
+    font-family: 'League Spartan Normal';
+    src: url('/LeagueSpartan-VF.ttf');
+}
+
+@font-face {
+    font-family: 'League Spartan Bold';
+    src: url('/LeagueSpartan-Bold.otf');
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'League Spartan Normal';
+    background-color: #000;
+    background-image: url("/images/testimage.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #FFF;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Header & Nav */
+body div#headernav {
+    width: 100%;
+    height: 50px;
+}
+
+nav {
+    background-color: rgba(0, 0, 0, 0.5);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    margin-top: 20px; /* Give it some breathing room */
+}
+
+nav div.logo {
+    font-family: 'League Spartan Bold';
+    width: 20%;
+    padding: 30px 36px;
+    display: flex;
+    float: left;
+}
+
+nav div.logo a {
+    color: #FFF;
+    font-size: 24px;
+}
+
+nav div.logo a:hover {
+    transition: .5s;
+    color: #bbb;
+}
+
+nav div.navigation-items {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 30px;
+}
+
+nav div.navigation-items a {
+    color: #FFF;
+}
+
+nav div.navigation-items a:hover {
+    transition: .5s;
+    color: #bbb;
+}
+
+nav div.item1, nav div.item2, nav div.item3, nav div.item4 {
+    padding-right: 40px;
+    float: right;
+}
+
+nav div.item5 hr {
+    height: 30px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    padding: 0;
+    margin: 0;
+}
+
+/* Sections */
+div.section1, div.section1_1 {
+    font-family: 'League Spartan Bold';
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-shadow: 0px 5px 20px rgba(0, 0, 0, 0.8);
+}
+
+div.section1 {
+    font-size: 80px;
+    height: 630px;
+}
+
+div.section1 p {
+    padding-top: 100px;
+}
+
+div.section1_1 {
+    font-size: 80px;
+    height: 300px;
+}
+
+div.section1_1 p {
+    padding-top: 80px;
+}
+
+div#section2, div#section3, div#section4, div#section2_1, div#section2_2 {
+    padding: 40px 20px;
+    font-size: 40px;
+}
+
+p.title {
+    color: #FFF;
+    text-align: center;
+    text-shadow: 0px 5px 15px rgba(0, 0, 0, 0.8);
+    margin-bottom: 40px;
+}
+
+/* Glass Cards */
+.centeritem, .glass-card {
+    background-color: rgba(0, 0, 0, 0.6);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+    padding: 40px;
+    margin: auto;
+    margin-bottom: 40px;
+    color: #FFF;
+}
+
+.centeritem {
+    max-width: 850px;
+}
+
+.glass-card {
+    max-width: 1200px;
+}
+
+.centeritem p, .glass-card p {
+    margin: 10px 5px;
+    line-height: 1.5;
+    font-size: 24px;
+}
+
+.centeritem img, .glass-card img {
+    max-width: 100%;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.glass-card p.sourse {
+    font-size: 16px;
+    font-style: italic;
+    color: #aaa;
+    margin-top: 10px;
+}
+
+.glass-card p.texttitle {
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.glass-card hr {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 30px 0;
+}
+
+/* Glass Buttons */
+.undercenter {
+    color: #FFF;
+    padding: 20px;
+    max-width: 300px;
+    text-align: center;
+    margin: auto;
+    border-radius: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.undercenter:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Footer */
+footer {
+    background-color: rgba(0, 0, 0, 0.7);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    height: 100px;
+    align-items: center;
+    text-align: center;
+    margin-top: 50px;
+}
+
+footer div.footer {
+    margin: auto;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Icon Buttons */
+.icon-btn {
+    width: 50px;
+    height: 50px;
+    background-color: rgba(0, 0, 0, 0.6);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    color: #FFF;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 24px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+}
+
+/* Sticky Header functionality from JS */
+header {
+    padding-left: 200px;
+    padding-right: 200px;
+    background: transparent;
+    z-index: 100;
+    position: relative; /* Let it sit naturally but over background */
+    transition: padding 300ms ease-in-out;
+}
+
+header.clone {
+    margin: 0;
+    padding-left: 0;
+    padding-right: 0;
+    width: 100%;
+    transform: translateY(-100%);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    transition: all 300ms ease-in-out;
+    box-sizing: border-box;
+}
+
+header.clone nav {
+    margin-top: 0;
+    border-radius: 0;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
+
+header.stick {
+    transform: translateY(0%);
+}
